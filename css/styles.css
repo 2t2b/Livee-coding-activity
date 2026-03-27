@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Times, serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #90ee90;
+}
+
+h1,
+h2 {
+  text-align: center;
+  padding: 25px;
+}
+
+.change-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.change-btn button {
+  padding: 12px 25px;
+  font-size: 1em;
+  font-weight: bold;
+  background-color: lightblue;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.change-btn button:hover {
+  background-color: #20B2AA;
+  transform: scale(1.15);
+  border-bottom: 5px solid;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.input-box input {
+    /* text-align: center; */
+    width: 300px;
+    height: 50px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    color: #000;
+    border-bottom: 2px solid black;
+    border-bottom: 2px solid black;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.input-box input:hover {
+  border-color: #20B2AA;
+  transform: scaleX(1.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.submit-btn {
+    text-align: center;
+    color: #90ee90;
+    margin-top: 15px;
+}
+
+.submit-btn button {
+  padding: 10px 15px;
+  font-size: 1em;
+  font-weight: bold;
+  background-color: #20B2AA;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn button:hover {
+  background-color: lightblue;
+  transform: scale(1.15);
+  border-bottom: 5px solid;
+  }
+
+p {
+    margin: 20px;
+    text-align: center;
+    padding: 10px;
+}
+
+footer {
+    height: 30px;
+    background-color: #333;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed; /* Stays at bottom */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    font-weight: bold;
+}
